@@ -30,6 +30,6 @@ add-zsh-hook precmd duration-info-precmd
 
 RPS1='${duration_info}%'
 
-PS1='%(?:%F{green}:%F{red})➜ %F{white}$(prompt-pwd)${(e)git_info[prompt]}%f '
+PS1='%(?:%F{green}:%F{red})%m %F{white}$(prompt-pwd)${(e)git_info[prompt]}%f '
 #unset RPS1
 
